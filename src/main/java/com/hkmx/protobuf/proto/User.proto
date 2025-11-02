@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+import "Grade.proto";
+
+option java_outer_classname = "UserBuf";
+option java_package = "com.hkmx.protobuf.protoentity";
+
+message User {
+
+    bytes byte1 = 1;
+    bytes byte2 = 2;
+    bytes byte3 = 3;
+    string name = 4;
+    bool bool1 = 5;
+    bool bool2 = 6;
+    sint32 int1 = 7;
+    sint32 int2 = 8;
+    sint64 long1 = 9;
+    sint64 long2 = 10;
+    float float1 = 11;
+    float float2 = 12;
+    double double1 = 13;
+    double double2 = 14;
+    Grade grade = 15;
+    repeated sint64 longarr= 16;
+    repeated bool booarr = 17;
+    repeated Grade gradearr = 18;
+    map<string , sint32> status = 19;
+    repeated Grade gradeSet = 20;
+
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_outer_classname = "CellVolMsgBuf";
+option java_package = "com.hkmx.protobuf.protoentity";
+
+message CellVolMsg {
+
+    int64 collectTime = 1;
+    int32 maxIndex = 2;
+    repeated uint32 detail = 3;
+
+}
+

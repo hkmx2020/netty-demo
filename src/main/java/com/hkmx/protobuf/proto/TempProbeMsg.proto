@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_outer_classname = "TempProbeMsgBuf";
+option java_package = "com.hkmx.protobuf.protoentity";
+
+message TempProbeMsg {
+
+    int64 collectTime = 1;
+    int32 maxIndex = 2;
+    repeated uint32 detail = 3;
+
+}
+

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+import "Grade.proto";
+
+option java_outer_classname = "User2Buf";
+option java_package = "com.hkmx.protobuf.protoentity";
+
+message User2 {
+
+    repeated Grade grades = 1;
+
+}

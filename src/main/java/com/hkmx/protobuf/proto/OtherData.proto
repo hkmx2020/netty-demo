@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+import "CellVolMsg.proto";
+import "TempProbeMsg.proto";
+
+option java_outer_classname = "OtherDataBuf";
+option java_package = "com.hkmx.protobuf.protoentity";
+
+message OtherData {
+
+    repeated CellVolMsg cellVolMsg = 1;
+	repeated TempProbeMsg tempProbeMsg = 2;
+
+}
+

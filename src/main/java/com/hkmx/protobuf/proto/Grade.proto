@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_outer_classname = "GradeBuf";
+option java_package = "com.hkmx.protobuf.protoentity";
+
+message Grade {
+
+    // 请求结果
+    string name = 1;
+    // 失败原因
+    int64 score = 2;
+
+    bool result = 3;
+
+    bytes type = 4;
+
+    uint32 age = 5;
+
+    repeated bool booarr = 6;
+
+    map<string , sint32> status = 7;
+
+}
